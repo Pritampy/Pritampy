@@ -12,7 +12,7 @@
 <line x1="44" y1="88" x2="796" y2="88" stroke="#30363d" stroke-dasharray="4,4"/>
 <g opacity="1">
   <text x="44" y="126" fill="#58a6ff" font-weight="600" font-size="18">OS</text>
-  <text x="204" y="126" fill="#e6edf3" font-size="17">Arch Linux x86_64</text>
+  <text x="204" y="126" fill="#e6edf3" font-size="17">Fedora Linux x86_64</text>
 </g>
 <g opacity="1">
   <text x="44" y="160" fill="#39c5cf" font-weight="600" font-size="18">Host</text>
@@ -20,31 +20,31 @@
 </g>
 <g opacity="1">
   <text x="44" y="194" fill="#3fb950" font-weight="600" font-size="18">Role</text>
-  <text x="204" y="194" fill="#e6edf3" font-size="17">Fullstack &amp; AI Engineer</text>
+  <text x="204" y="194" fill="#e6edf3" font-size="17">SDE (Backend &amp; Applied AI) @ CarePlix</text>
 </g>
 <g opacity="1">
-  <text x="44" y="228" fill="#d29922" font-weight="600" font-size="18">Uptime</text>
-  <text x="204" y="228" fill="#e6edf3" font-size="17">Coding since 2021</text>
+  <text x="44" y="228" fill="#d29922" font-weight="600" font-size="18">Portfolio</text>
+  <text x="204" y="228" fill="#e6edf3" font-size="17">https://pritampy.web.app</text>
 </g>
 <g opacity="1">
   <text x="44" y="262" fill="#bc8cff" font-weight="600" font-size="18">Languages</text>
-  <text x="204" y="262" fill="#e6edf3" font-size="17">Python, Java, C++, JavaScript, SQL</text>
+  <text x="204" y="262" fill="#e6edf3" font-size="17">Python, C/C++, SQL, JavaScript, PHP</text>
 </g>
 <g opacity="1">
-  <text x="44" y="296" fill="#58a6ff" font-weight="600" font-size="18">Frameworks</text>
-  <text x="204" y="296" fill="#e6edf3" font-size="17">Django, React, Flask, PyTorch, Docker</text>
+  <text x="44" y="296" fill="#58a6ff" font-weight="600" font-size="18">Stack</text>
+  <text x="204" y="296" fill="#e6edf3" font-size="17">FastAPI, PyTorch, ONNX, Docker, AWS</text>
 </g>
 <g opacity="1">
-  <text x="44" y="330" fill="#39c5cf" font-weight="600" font-size="18">Databases</text>
-  <text x="204" y="330" fill="#e6edf3" font-size="17">PostgreSQL, MongoDB, MySQL</text>
+  <text x="44" y="330" fill="#39c5cf" font-weight="600" font-size="18">Data</text>
+  <text x="204" y="330" fill="#e6edf3" font-size="17">PostgreSQL, Redis, MySQL, MongoDB</text>
 </g>
 <g opacity="1">
-  <text x="44" y="364" fill="#3fb950" font-weight="600" font-size="18">Algorithms</text>
-  <text x="204" y="364" fill="#e6edf3" font-size="17">1000+ DSA questions solved on LeetCode</text>
+  <text x="44" y="364" fill="#3fb950" font-weight="600" font-size="18">AI &amp; Speech</text>
+  <text x="204" y="364" fill="#e6edf3" font-size="17">OpenCV, MediaPipe, SyncNet v2, Kokoro TTS</text>
 </g>
 <g opacity="1">
   <text x="44" y="398" fill="#d29922" font-weight="600" font-size="18">Focus</text>
-  <text x="204" y="398" fill="#e6edf3" font-size="17">Scalable Systems · Machine Learning · Web Dev</text>
+  <text x="204" y="398" fill="#e6edf3" font-size="17">Biometric Liveness · Speech AI · FHIR/ABHA</text>
 </g>
 <g opacity="1">
   <text x="44" y="432" fill="#e6edf3" font-weight="600" font-size="18">Contact</text>

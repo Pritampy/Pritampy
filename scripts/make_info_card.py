@@ -26,15 +26,15 @@ PURPLE = "#bc8cff"
 CYAN = "#39c5cf"
 
 info_items = [
-    ("OS", "Arch Linux x86_64", BLUE),
+    ("OS", "Fedora Linux x86_64", BLUE),
     ("Host", "GitHub @Pritampy", CYAN),
-    ("Role", "Fullstack &amp; AI Engineer", GREEN),
-    ("Uptime", "Coding since 2021", YELLOW),
-    ("Languages", "Python, Java, C++, JavaScript, SQL", PURPLE),
-    ("Frameworks", "Django, React, Flask, PyTorch, Docker", BLUE),
-    ("Databases", "PostgreSQL, MongoDB, MySQL", CYAN),
-    ("Algorithms", "1000+ DSA questions solved on LeetCode", GREEN),
-    ("Focus", "Scalable Systems · Machine Learning · Web Dev", YELLOW),
+    ("Role", "SDE (Backend &amp; Applied AI) @ CarePlix", GREEN),
+    ("Portfolio", "https://pritampy.web.app", YELLOW),
+    ("Languages", "Python, C/C++, SQL, JavaScript, PHP", PURPLE),
+    ("Stack", "FastAPI, PyTorch, ONNX, Docker, AWS", BLUE),
+    ("Data", "PostgreSQL, Redis, MySQL, MongoDB", CYAN),
+    ("AI &amp; Speech", "OpenCV, MediaPipe, SyncNet v2, Kokoro TTS", GREEN),
+    ("Focus", "Biometric Liveness · Speech AI · FHIR/ABHA", YELLOW),
     ("Contact", "pritamsingh07102001@gmail.com", INK),
 ]
 

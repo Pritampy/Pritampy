@@ -35,10 +35,48 @@
 <br>
 <br>
 
+<h3><code>pritam@github ~ $ ./projects.sh</code></h3>
+
+<table>
+<tr>
+<th align="left">Project</th>
+<th align="left">Focus</th>
+<th align="left">Stack</th>
+</tr>
+<tr>
+<td><a href="https://pritampy.web.app/projects/lipguard-deepfake-cascade"><b>LipGuard &amp; Anti-Spoofing Cascade</b></a></td>
+<td>Real-time 0.6s audio-visual liveness &amp; ONNX deepfake defense</td>
+<td><code>SyncNet v2</code> <code>ArcFace</code> <code>ONNX</code></td>
+</tr>
+<tr>
+<td><a href="https://pritampy.web.app/projects/clinical-voice-fhir-abha"><b>MER Voice Agent &amp; FHIR/ABHA</b></a></td>
+<td>15-language clinical voice agent, local Kokoro TTS &amp; health APIs</td>
+<td><code>FastAPI</code> <code>Kokoro TTS</code> <code>FHIR</code> <code>AWS</code></td>
+</tr>
+<tr>
+<td><a href="https://pritampy.web.app/projects/fitness-point-biometric"><b>Fitness Point / E-One Biometric</b></a></td>
+<td>Cloud gym billing integrated with Secureye &amp; ZKTeco readers</td>
+<td><code>Python</code> <code>REST</code> <code>ZKTeco</code></td>
+</tr>
+<tr>
+<td><a href="https://pritampy.web.app/projects/brain-tumor-detection"><b>Brain Tumor Detection</b></a></td>
+<td>Published MRI classifier combining VGG19 &amp; radiomics (92–95%)</td>
+<td><code>TensorFlow</code> <code>VGG19</code> <code>OpenCV</code> <code>Flask</code></td>
+</tr>
+<tr>
+<td><a href="https://pritampy.web.app/projects/localit-hyperlocal-commerce"><b>LocalIt · NutriScale · GestureAudio</b></a></td>
+<td>Hyperlocal commerce, Redis nutrition API &amp; 21-pt CPU hand tracking</td>
+<td><code>React</code> <code>Redis</code> <code>MediaPipe</code> <code>AWS</code></td>
+</tr>
+</table>
+
+<br>
+
 <h3><code>pritam@github ~ $ ./links.sh</code></h3>
 
-<p><b>Fullstack Developer · AI Engineer · Problem Solver</b></p>
+<p><b>Software Development Engineer (Backend &amp; Applied AI) · CarePlix Healthcare</b></p>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-pritampy.web.app-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pritampy.web.app)
 [![GitHub](https://img.shields.io/badge/GitHub-Pritampy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pritampy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pritam_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Pritampy/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Pritampy-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Pritampy/)
