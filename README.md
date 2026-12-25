@@ -44,6 +44,11 @@
 <th align="left">Stack</th>
 </tr>
 <tr>
+<td><a href="https://github.com/Pritampy/wound-seg-edge"><b>wound-seg-edge</b></a></td>
+<td>Real-time wound segmentation (0.940 mAP@50), ONNX &amp; 3.3 MB INT8 mobile</td>
+<td><code>YOLO11n-seg</code> <code>ONNX</code> <code>LiteRT</code></td>
+</tr>
+<tr>
 <td><a href="https://pritampy.web.app/projects/lipguard-deepfake-cascade"><b>LipGuard &amp; Anti-Spoofing Cascade</b></a></td>
 <td>Real-time 0.6s audio-visual liveness &amp; ONNX deepfake defense</td>
 <td><code>SyncNet v2</code> <code>ArcFace</code> <code>ONNX</code></td>
